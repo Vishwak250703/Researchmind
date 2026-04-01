@@ -1,3 +1,13 @@
+---
+title: ResearchMind
+emoji: 🧠
+colorFrom: blue
+colorTo: purple
+sdk: docker
+pinned: false
+app_port: 7860
+---
+
 # 🧠 ResearchMind — AI Research Agent
 
 > An autonomous AI research assistant that searches the web, reads academic papers, and delivers structured research briefs with citations and confidence scores — in under a minute.
